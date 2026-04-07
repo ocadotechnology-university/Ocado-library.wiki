@@ -1,3 +1,4 @@
+# Opracowane przez: Uladzislau Trybukhouski, data redakcji: 08.04.2026, wersja 1.0
 # Architektura i zasady działania systemu
 1. Identyfikacja książek: Każda książka posiada własny, wewnętrzny numer w formacie np. OC_WRO_B_0001.
 
