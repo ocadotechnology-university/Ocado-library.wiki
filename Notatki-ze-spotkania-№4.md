@@ -5,4 +5,4 @@
 4. Dodano do zrealizowania 4 backendowych zadania, wykonawca: Mykhailo Dek.
 5. Dodano do zrealizowania 11 frontendowych zadań, wykonawca: Uladzislau Trybukhouski.
 6. Rozpoczęto pracę nad prostym API do komunikacji między frontendem a backendem.
-7. Tabeli bazodanowe potrzebują lekkiemu redagowaniu.
+7. Tabeli bazodanowe potrzebują lekkiego redagowania.
