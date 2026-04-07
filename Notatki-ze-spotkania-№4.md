@@ -1,4 +1,4 @@
-# Opracowane przez Mykhailo Dek, data redakcji 08.04.2026, wersja 1.2
+# Opracowane przez Mykhailo Dek, data redakcji 08.04.2026, wersja 1.3
 1. Zostało omówione i rozpoczęte zagadnienie tworzenia componentów w React'cie.
 2. Zostały dodane nowe zadania i przydział do osób wykonujących te zadania.
 3. Dodano do zrealizowania 4 bazodanowych zadania, wykonawca: Jędrzej Biernacki.
